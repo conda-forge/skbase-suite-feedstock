@@ -1,5 +1,5 @@
 {% set name = "scikit-base" %}
-{% set version = "1.2.1" %}
+{% set version = "1.2.2" %}
 
 package:
   name: {{ name|lower }}-suite
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 6cccfab1cf51e36141b731fe3248bd3c1a55361e965ddc7457be75ad8a9803eb
+  sha256: 1d2da4f39083b2208cd81260eabe3c465cfcf43c9d61b51204866143f6146100
 
 build:
   noarch: python
